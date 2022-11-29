@@ -1,1 +1,1 @@
-Welcome to the la-venganza-de-los-patos wiki!
+En este repositorio estan las bitácoras semanales y el codigo utilizado para el funcionamiento del proyecto.
